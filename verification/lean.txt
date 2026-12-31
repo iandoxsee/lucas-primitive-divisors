@@ -1,0 +1,529 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+ℹ [2981/3034] Built FirstPrimes.Primitive.LatticeDigit (3.6s)
+info: FirstPrimes/Primitive/LatticeDigit.lean:130:0: 'FirstPrimes.LatticeDigit.top_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeDigit.lean:131:0: 'FirstPrimes.LatticeDigit.adjoint' depends on axioms: [propext, Quot.sound]
+info: FirstPrimes/Primitive/LatticeDigit.lean:132:0: 'FirstPrimes.LatticeDigit.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeDigit.lean:133:0: 'FirstPrimes.LatticeDigit.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeDigit.lean:134:0: 'FirstPrimes.LatticeDigit.logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2982/3034] Built FirstPrimes.Primitive.LatticeIdeal (5.5s)
+info: FirstPrimes/Primitive/LatticeIdeal.lean:223:0: 'LatticeIdeal.bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeIdeal.lean:224:0: 'LatticeIdeal.gram_H_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2983/3034] Built FirstPrimes.Primitive.LargeTwo (6.1s)
+info: FirstPrimes/Primitive/LargeTwo.lean:274:0: 'FirstPrimes.LargeTwo.probe_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:275:0: 'FirstPrimes.LargeTwo.probe_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:276:0: 'FirstPrimes.LargeTwo.probe_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:277:0: 'FirstPrimes.LargeTwo.denom_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:278:0: 'FirstPrimes.LargeTwo.weight_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:279:0: 'FirstPrimes.LargeTwo.bound_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:280:0: 'FirstPrimes.LargeTwo.third_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:281:0: 'FirstPrimes.LargeTwo.probe_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:282:0: 'FirstPrimes.LargeTwo.bound_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:283:0: 'FirstPrimes.LargeTwo.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:284:0: 'FirstPrimes.LargeTwo.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:285:0: 'FirstPrimes.LargeTwo.bound_two_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:286:0: 'FirstPrimes.LargeTwo.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LargeTwo.lean:287:0: 'FirstPrimes.LargeTwo.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2984/3034] Built FirstPrimes.Primitive.Ramanujan (1.9s)
+ℹ [2985/3034] Built FirstPrimes.Primitive.FourierFilter (4.2s)
+info: FirstPrimes/Primitive/FourierFilter.lean:288:0: 'FirstPrimes.FourierFilter.orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourierFilter.lean:289:0: 'FirstPrimes.FourierFilter.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourierFilter.lean:290:0: 'FirstPrimes.FourierFilter.filter_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourierFilter.lean:291:0: 'FirstPrimes.FourierFilter.prime_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourierFilter.lean:292:0: 'FirstPrimes.FourierFilter.corner_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourierFilter.lean:293:0: 'FirstPrimes.FourierFilter.repeated_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourierFilter.lean:294:0: 'FirstPrimes.FourierFilter.rational_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourierFilter.lean:295:0: 'FirstPrimes.FourierFilter.constant_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2987/3034] Built FirstPrimes.Recurrence (1.5s)
+ℹ [2989/3034] Built FirstPrimes.Primitive.LiftProduct (2.4s)
+info: FirstPrimes/Primitive/LiftProduct.lean:95:0: 'FirstPrimes.LiftProduct.mul_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftProduct.lean:96:0: 'FirstPrimes.LiftProduct.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftProduct.lean:97:0: 'FirstPrimes.LiftProduct.indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2990/3034] Built FirstPrimes.Primitive.LocalSplit (5.1s)
+info: FirstPrimes/Primitive/LocalSplit.lean:401:0: 'FirstPrimes.LocalSplit.Layer.plusTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:402:0: 'FirstPrimes.LocalSplit.Layer.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:403:0: 'FirstPrimes.LocalSplit.Layer.steinAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:404:0: 'FirstPrimes.LocalSplit.Layer.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:405:0: 'FirstPrimes.LocalSplit.Tower.baseOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:406:0: 'FirstPrimes.LocalSplit.Tower.oddZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:407:0: 'FirstPrimes.LocalSplit.Tower.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:408:0: 'FirstPrimes.LocalSplit.Tower.monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:409:0: 'FirstPrimes.LocalSplit.Tower.coeffBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:410:0: 'FirstPrimes.LocalSplit.Tower.testBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LocalSplit.lean:411:0: 'FirstPrimes.LocalSplit.Tower.quotientBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2991/3034] Built FirstPrimes.Primitive.LatticeTransfer (2.9s)
+info: FirstPrimes/Primitive/LatticeTransfer.lean:133:0: 'FirstPrimes.LatticeDigit.Coordinates.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeTransfer.lean:134:0: 'FirstPrimes.LatticeDigit.Coordinates.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeTransfer.lean:135:0: 'FirstPrimes.LatticeDigit.Coordinates.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2992/3034] Built FirstPrimes.Primitive.CyclotomicValuation (11s)
+info: FirstPrimes/Primitive/CyclotomicValuation.lean:267:0: 'FirstPrimes.CyclotomicValuation.geom_mod_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclotomicValuation.lean:268:0: 'FirstPrimes.CyclotomicValuation.divides_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclotomicValuation.lean:269:0: 'FirstPrimes.CyclotomicValuation.old_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclotomicValuation.lean:270:0: 'FirstPrimes.CyclotomicValuation.hit_iff_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclotomicValuation.lean:271:0: 'FirstPrimes.CyclotomicValuation.new_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclotomicValuation.lean:272:0: 'FirstPrimes.CyclotomicValuation.old_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclotomicValuation.lean:273:0: 'FirstPrimes.CyclotomicValuation.new_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2993/3034] Built FirstPrimes.Primitive.OddRaw (3.3s)
+info: FirstPrimes/Primitive/OddRaw.lean:108:0: 'FirstPrimes.OddRaw.square_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddRaw.lean:109:0: 'FirstPrimes.OddRaw.dyadic_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddRaw.lean:110:0: 'FirstPrimes.OddRaw.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddRaw.lean:111:0: 'FirstPrimes.OddRaw.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddRaw.lean:112:0: 'FirstPrimes.OddRaw.four_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddRaw.lean:113:0: 'FirstPrimes.OddRaw.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2994/3034] Built FirstPrimes.Primitive.OddSize (2.0s)
+info: FirstPrimes/Primitive/OddSize.lean:101:0: 'FirstPrimes.OddSize.local_bound' depends on axioms: [propext, Quot.sound]
+info: FirstPrimes/Primitive/OddSize.lean:102:0: 'FirstPrimes.OddSize.odd_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddSize.lean:103:0: 'FirstPrimes.OddSize.size_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddSize.lean:104:0: 'FirstPrimes.OddSize.size_of_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddSize.lean:105:0: 'FirstPrimes.OddSize.fixed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddSize.lean:106:0: 'FirstPrimes.OddSize.index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2995/3034] Built FirstPrimes.Primitive.FiniteTwo (5.2s)
+info: FirstPrimes/Primitive/FiniteTwo.lean:219:0: 'FirstPrimes.FiniteTwo.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteTwo.lean:220:0: 'FirstPrimes.FiniteTwo.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteTwo.lean:221:0: 'FirstPrimes.FiniteTwo.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteTwo.lean:222:0: 'FirstPrimes.FiniteTwo.bit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteTwo.lean:223:0: 'FirstPrimes.FiniteTwo.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteTwo.lean:224:0: 'FirstPrimes.FiniteTwo.fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteTwo.lean:225:0: 'FirstPrimes.FiniteTwo.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteTwo.lean:226:0: 'FirstPrimes.FiniteTwo.under_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteTwo.lean:227:0: 'FirstPrimes.FiniteTwo.tiny_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteTwo.lean:228:0: 'FirstPrimes.FiniteTwo.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2996/3034] Built FirstPrimes.Primitive.PoleOffset (3.2s)
+info: FirstPrimes/Primitive/PoleOffset.lean:103:0: 'FirstPrimes.PoleOffset.step_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/PoleOffset.lean:104:0: 'FirstPrimes.PoleOffset.offset_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/PoleOffset.lean:105:0: 'FirstPrimes.PoleOffset.pole_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/PoleOffset.lean:106:0: 'FirstPrimes.PoleOffset.shifted_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/PoleOffset.lean:107:0: 'FirstPrimes.PoleOffset.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2997/3034] Built FirstPrimes.Transfer (2.9s)
+ℹ [2998/3034] Built FirstPrimes.Primitive.PoleCount (5.2s)
+info: FirstPrimes/Primitive/PoleCount.lean:78:0: 'FirstPrimes.PoleCount.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2999/3034] Built FirstPrimes.Primitive.FiniteOdd (26s)
+info: FirstPrimes/Primitive/FiniteOdd.lean:186:0: 'FirstPrimes.FiniteOdd.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteOdd.lean:187:0: 'FirstPrimes.FiniteOdd.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FiniteOdd.lean:188:0: 'FirstPrimes.FiniteOdd.finite_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3000/3034] Built FirstPrimes.CycloOrder (3.4s)
+ℹ [3001/3034] Built FirstPrimes.Primitive.LucasValuation (5.1s)
+info: FirstPrimes/Primitive/LucasValuation.lean:120:0: 'FirstPrimes.CyclotomicValuation.lucas_binet' depends on axioms: [propext, Quot.sound]
+info: FirstPrimes/Primitive/LucasValuation.lean:121:0: 'FirstPrimes.CyclotomicValuation.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LucasValuation.lean:122:0: 'FirstPrimes.CyclotomicValuation.lucas_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3002/3034] Built FirstPrimes.SignedQR (8.6s)
+✔ [3003/3034] Built FirstPrimes.SquareClass (1.9s)
+ℹ [3004/3034] Built FirstPrimes.Primitive.LiftRows (6.7s)
+info: FirstPrimes/Primitive/LiftRows.lean:299:0: 'FirstPrimes.LiftRows.flat_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:300:0: 'FirstPrimes.LiftRows.odd_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:301:0: 'FirstPrimes.LiftRows.single_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:302:0: 'FirstPrimes.LiftRows.double_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:303:0: 'FirstPrimes.LiftRows.half_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:304:0: 'FirstPrimes.LiftRows.single_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:305:0: 'FirstPrimes.LiftRows.double_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:306:0: 'FirstPrimes.LiftRows.single_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:307:0: 'FirstPrimes.LiftRows.double_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:308:0: 'FirstPrimes.LiftRows.double_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftRows.lean:309:0: 'FirstPrimes.LiftRows.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3005/3034] Built FirstPrimes.FibProducts (2.5s)
+ℹ [3006/3034] Built FirstPrimes.Primitive.SplitDegree (3.2s)
+info: FirstPrimes/Primitive/SplitDegree.lean:130:0: 'FirstPrimes.SplitDegree.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitDegree.lean:131:0: 'FirstPrimes.SplitDegree.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitDegree.lean:132:0: 'FirstPrimes.SplitDegree.degree_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3007/3036] Built FirstPrimes.Primitive.OddPowerSum (3.2s)
+info: FirstPrimes/Primitive/OddPowerSum.lean:133:0: 'FirstPrimes.OddPowerSum.rad_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddPowerSum.lean:134:0: 'FirstPrimes.OddPowerSum.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddPowerSum.lean:135:0: 'FirstPrimes.OddPowerSum.enumerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddPowerSum.lean:136:0: 'FirstPrimes.OddPowerSum.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/OddPowerSum.lean:137:0: 'FirstPrimes.OddPowerSum.power_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3008/3036] Built FirstPrimes.LucasTarget (2.3s)
+ℹ [3009/3038] Built FirstPrimes.Primitive.SplitCutoff (3.1s)
+info: FirstPrimes/Primitive/SplitCutoff.lean:60:0: 'FirstPrimes.SplitCutoff.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitCutoff.lean:61:0: 'FirstPrimes.SplitCutoff.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3011/3038] Built FirstPrimes.Border (5.1s)
+✔ [3014/3038] Built FirstPrimes.TargetFactors (2.1s)
+ℹ [3016/3038] Built FirstPrimes.Primitive.LiftDescent (3.5s)
+info: FirstPrimes/Primitive/LiftDescent.lean:101:0: 'FirstPrimes.LiftDescent.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftDescent.lean:102:0: 'FirstPrimes.LiftDescent.divisor_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftDescent.lean:103:0: 'FirstPrimes.LiftDescent.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftDescent.lean:104:0: 'FirstPrimes.LiftDescent.descend_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LiftDescent.lean:105:0: 'FirstPrimes.LiftDescent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3017/3039] Built FirstPrimes.Normal (2.8s)
+✔ [3018/3043] Built FirstPrimes.RankFactors (2.0s)
+✔ [3019/3043] Built FirstPrimes.TargetEquivalence (2.1s)
+ℹ [3022/3062] Built FirstPrimes.Primitive.RawDescent (3.8s)
+info: FirstPrimes/Primitive/RawDescent.lean:124:0: 'FirstPrimes.RawDescent.trace_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/RawDescent.lean:125:0: 'FirstPrimes.RawDescent.descend_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/RawDescent.lean:126:0: 'FirstPrimes.RawDescent.descend_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/RawDescent.lean:127:0: 'FirstPrimes.RawDescent.indexed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/RawDescent.lean:128:0: 'FirstPrimes.RawDescent.to_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3063/3228] Built FirstPrimes.Shear (3.2s)
+ℹ [3064/3228] Built FirstPrimes.Primitive.SignedFactors (4.2s)
+info: FirstPrimes/Primitive/SignedFactors.lean:134:0: 'FirstPrimes.CyclotomicValuation.signed_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SignedFactors.lean:135:0: 'FirstPrimes.CyclotomicValuation.lucas_signed_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3065/3228] Built FirstPrimes.EarlyResidue (1.7s)
+✔ [3067/3228] Built FirstPrimes.FinitePath (3.4s)
+✔ [3069/3228] Built FirstPrimes.SawMove (2.8s)
+✔ [3070/3228] Built FirstPrimes.Adjacent (3.4s)
+ℹ [3071/3228] Built FirstPrimes.Primitive.LatticeTrace (3.1s)
+info: FirstPrimes/Primitive/LatticeTrace.lean:108:0: 'LatticeTrace.multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3072/3228] Built FirstPrimes.LinearIdeal (3.7s)
+✔ [3073/3228] Built FirstPrimes.Inertia (3.9s)
+✔ [3075/3228] Built FirstPrimes.SmallFactors (2.7s)
+ℹ [3076/3228] Built FirstPrimes.Primitive.SplitLucas (5.0s)
+info: FirstPrimes/Primitive/SplitLucas.lean:102:0: 'FirstPrimes.SplitLucas.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitLucas.lean:103:0: 'FirstPrimes.SplitLucas.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitLucas.lean:104:0: 'FirstPrimes.SplitLucas.witness_of_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3077/3228] Built FirstPrimes.AuxiliaryThree (3.0s)
+✔ [3079/3228] Built FirstPrimes.MobiusParity (5.5s)
+✔ [3080/3228] Built FirstPrimes.IntegralQR (7.0s)
+ℹ [3081/3228] Built FirstPrimes.Primitive.SplitReturn (11s)
+info: FirstPrimes/Primitive/SplitReturn.lean:335:0: 'FirstPrimes.SplitReturn.final_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitReturn.lean:336:0: 'FirstPrimes.SplitReturn.lift_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitReturn.lean:337:0: 'FirstPrimes.SplitReturn.large_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitReturn.lean:338:0: 'FirstPrimes.SplitReturn.exclude_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitReturn.lean:339:0: 'FirstPrimes.SplitReturn.failure_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitReturn.lean:411:0: 'FirstPrimes.SplitReturn.sampled_of_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitReturn.lean:439:0: 'FirstPrimes.SplitReturn.euclidean_of_symbols' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitReturn.lean:456:0: 'FirstPrimes.SplitReturn.failure_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3082/3228] Built FirstPrimes.Primitive.SplitUniform (5.7s)
+info: FirstPrimes/Primitive/SplitUniform.lean:117:0: 'FirstPrimes.SplitUniform.trace_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitUniform.lean:118:0: 'FirstPrimes.SplitUniform.not_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitUniform.lean:119:0: 'FirstPrimes.SplitUniform.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitUniform.lean:120:0: 'FirstPrimes.SplitUniform.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3083/3228] Built FirstPrimes.ThreeCharacter (2.3s)
+✔ [3084/3228] Built FirstPrimes.ThreeVanishing (1.7s)
+✔ [3085/3228] Built FirstPrimes.ReducedOrder (1.9s)
+✔ [3086/3228] Built FirstPrimes.TripleLift (2.0s)
+✔ [3087/3228] Built FirstPrimes.PowerBasis (4.0s)
+ℹ [3088/3228] Built FirstPrimes.Primitive.LatticeCompare (5.4s)
+info: FirstPrimes/Primitive/LatticeCompare.lean:140:0: 'LatticeCompare.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3089/3228] Built FirstPrimes.Primitive.SampleCoefficient (3.3s)
+info: FirstPrimes/Primitive/SampleCoefficient.lean:53:0: 'FirstPrimes.SplitReturn.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3090/3228] Built FirstPrimes.Primitive.SampleSigns (4.7s)
+info: FirstPrimes/Primitive/SampleSigns.lean:110:0: 'FirstPrimes.SplitReturn.U_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SampleSigns.lean:111:0: 'FirstPrimes.SplitReturn.reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SampleSigns.lean:112:0: 'FirstPrimes.SplitReturn.sampleLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3091/3228] Built FirstPrimes.Primitive.SplitFamilies (4.1s)
+info: FirstPrimes/Primitive/SplitFamilies.lean:167:0: 'FirstPrimes.SplitFamilies.atom_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitFamilies.lean:168:0: 'FirstPrimes.SplitFamilies.to_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitFamilies.lean:169:0: 'FirstPrimes.SplitFamilies.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitFamilies.lean:170:0: 'FirstPrimes.SplitFamilies.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3092/3228] Built FirstPrimes.TransferBits (1.8s)
+✔ [3093/3228] Built FirstPrimes.TraceDegree (3.0s)
+ℹ [3094/3228] Built FirstPrimes.Primitive.LatticePair (6.2s)
+info: FirstPrimes/Primitive/LatticePair.lean:161:0: 'LatticeIdeal.perfect_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticePair.lean:162:0: 'LatticeIdeal.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticePair.lean:163:0: 'LatticeIdeal.gram_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticePair.lean:164:0: 'LatticeIdeal.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticePair.lean:165:0: 'LatticeIdeal.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3095/3228] Built FirstPrimes.Primitive.LatticeReal (4.4s)
+info: FirstPrimes/Primitive/LatticeReal.lean:104:0: 'LatticeReal.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3096/3228] Built FirstPrimes.Primitive.LatticeLift (7.8s)
+info: FirstPrimes/Primitive/LatticeLift.lean:186:0: 'LatticeCompare.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3097/3228] Built FirstPrimes.Primitive.SampleComplete (6.9s)
+info: FirstPrimes/Primitive/SampleComplete.lean:66:0: 'FirstPrimes.SplitReturn.sampleLaw_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SampleComplete.lean:67:0: 'FirstPrimes.SplitReturn.failure_coprime_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SampleComplete.lean:68:0: 'FirstPrimes.SplitReturn.failure_square_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3098/3228] Built FirstPrimes.Primitive.GeneralData (2.8s)
+info: FirstPrimes/Primitive/GeneralData.lean:78:0: 'FirstPrimes.GeneralData.shape_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/GeneralData.lean:79:0: 'FirstPrimes.GeneralData.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/GeneralData.lean:80:0: 'FirstPrimes.GeneralData.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3099/3228] Built FirstPrimes.DirectMove (2.8s)
+ℹ [3100/3228] Built FirstPrimes.Primitive.CyclicExtraction (9.9s)
+info: FirstPrimes/Primitive/CyclicExtraction.lean:521:0: 'FirstPrimes.CyclicExtraction.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:522:0: 'FirstPrimes.CyclicExtraction.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:523:0: 'FirstPrimes.CyclicExtraction.eq_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:524:0: 'FirstPrimes.CyclicExtraction.alternate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:525:0: 'FirstPrimes.CyclicExtraction.monomial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:526:0: 'FirstPrimes.CyclicExtraction.third_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:527:0: 'FirstPrimes.CyclicExtraction.double_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:528:0: 'FirstPrimes.CyclicExtraction.to_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:529:0: 'FirstPrimes.CyclicExtraction.observations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:530:0: 'FirstPrimes.CyclicExtraction.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:531:0: 'FirstPrimes.CyclicExtraction.local_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:532:0: 'FirstPrimes.CyclicExtraction.local_alternate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExtraction.lean:533:0: 'FirstPrimes.CyclicExtraction.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3101/3228] Built FirstPrimes.Primitive.NormSquare (7.2s)
+info: FirstPrimes/Primitive/NormSquare.lean:77:0: 'LatticeReal.norm_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3102/3228] Built FirstPrimes.Primitive.LatticeBridge (4.4s)
+info: FirstPrimes/Primitive/LatticeBridge.lean:74:0: 'FirstPrimes.LatticeDigit.Coordinates.matrix_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3103/3228] Built FirstPrimes.Primitive.SquareCriterion (3.3s)
+info: FirstPrimes/Primitive/SquareCriterion.lean:56:0: 'FirstPrimes.SplitReturn.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3104/3228] Built FirstPrimes.Primitive.SplitProduct (3.0s)
+info: FirstPrimes/Primitive/SplitProduct.lean:158:0: 'FirstPrimes.SplitProduct.chosen_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3105/3228] Built FirstPrimes.Primitive.ShapeUnique (3.7s)
+info: FirstPrimes/Primitive/ShapeUnique.lean:37:0: 'FirstPrimes.ShapeUnique.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3106/3228] Built FirstPrimes.Primitive.HighData (2.0s)
+info: FirstPrimes/Primitive/HighData.lean:54:0: 'FirstPrimes.HighData.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3107/3228] Built FirstPrimes.Primitive.NegData (2.8s)
+info: FirstPrimes/Primitive/NegData.lean:69:0: 'FirstPrimes.NegData.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3228] Built FirstPrimes.Primitive.CyclicBroad (3.5s)
+info: FirstPrimes/Primitive/CyclicBroad.lean:65:0: 'FirstPrimes.CyclicBroad.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicBroad.lean:66:0: 'FirstPrimes.CyclicBroad.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicBroad.lean:67:0: 'FirstPrimes.CyclicBroad.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3109/3228] Built FirstPrimes.LeafParity (3.6s)
+ℹ [3110/3228] Built FirstPrimes.Primitive.LatticeBuild (4.0s)
+info: FirstPrimes/Primitive/LatticeBuild.lean:61:0: 'LatticeTrace.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3111/3228] Built FirstPrimes.Primitive.LatticeRows (7.7s)
+info: FirstPrimes/Primitive/LatticeRows.lean:421:0: 'FirstPrimes.LatticeRows.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRows.lean:422:0: 'FirstPrimes.LatticeRows.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRows.lean:423:0: 'FirstPrimes.LatticeRows.contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRows.lean:424:0: 'FirstPrimes.LatticeRows.test_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRows.lean:425:0: 'FirstPrimes.LatticeRows.norm_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRows.lean:426:0: 'FirstPrimes.LatticeRows.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRows.lean:427:0: 'FirstPrimes.LatticeRows.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRows.lean:428:0: 'FirstPrimes.LatticeRows.no_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRows.lean:429:0: 'FirstPrimes.LatticeRows.stable_of_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRows.lean:430:0: 'FirstPrimes.LatticeRows.finite_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3228] Built FirstPrimes.Primitive.SquareRelations (4.4s)
+info: FirstPrimes/Primitive/SquareRelations.lean:145:0: 'FirstPrimes.SplitReturn.failure_iff_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SquareRelations.lean:146:0: 'FirstPrimes.SplitReturn.no_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3228] Built FirstPrimes.Primitive.SplitUnitary (4.1s)
+info: FirstPrimes/Primitive/SplitUnitary.lean:131:0: 'FirstPrimes.SplitProduct.failure_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3228] Built FirstPrimes.Primitive.CyclicCubic (3.9s)
+info: FirstPrimes/Primitive/CyclicCubic.lean:134:0: 'FirstPrimes.CyclicCubic.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCubic.lean:135:0: 'FirstPrimes.CyclicCubic.odd_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCubic.lean:136:0: 'FirstPrimes.CyclicCubic.size_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCubic.lean:137:0: 'FirstPrimes.CyclicCubic.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCubic.lean:138:0: 'FirstPrimes.CyclicCubic.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3115/3228] Built FirstPrimes.VanishingBridge (1.8s)
+✔ [3116/3228] Built FirstPrimes.PrimeParity (88s)
+ℹ [3117/3228] Built FirstPrimes.Primitive.LatticeRoots (4.1s)
+info: FirstPrimes/Primitive/LatticeRoots.lean:182:0: 'LatticeRoots.Z_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRoots.lean:183:0: 'LatticeRoots.eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRoots.lean:184:0: 'LatticeRoots.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3118/3228] Built FirstPrimes.Primitive.HighDigitLimit (3.0s)
+info: FirstPrimes/Primitive/HighDigitLimit.lean:132:0: 'FirstPrimes.HighDigit.thirty_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighDigitLimit.lean:133:0: 'FirstPrimes.HighDigit.real_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3119/3228] Built FirstPrimes.Primitive.CyclicCoordinates (5.6s)
+info: FirstPrimes/Primitive/CyclicCoordinates.lean:258:0: 'FirstPrimes.CyclicCoordinates.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCoordinates.lean:259:0: 'FirstPrimes.CyclicCoordinates.leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCoordinates.lean:260:0: 'FirstPrimes.CyclicCoordinates.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCoordinates.lean:261:0: 'FirstPrimes.CyclicCoordinates.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCoordinates.lean:262:0: 'FirstPrimes.CyclicCoordinates.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCoordinates.lean:263:0: 'FirstPrimes.CyclicCoordinates.bar_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCoordinates.lean:264:0: 'FirstPrimes.CyclicCoordinates.bar_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicCoordinates.lean:265:0: 'FirstPrimes.CyclicCoordinates.bar_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3120/3228] Built FirstPrimes.Primitive.CyclicPowers (4.2s)
+info: FirstPrimes/Primitive/CyclicPowers.lean:191:0: 'FirstPrimes.CyclicPowers.unit_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicPowers.lean:192:0: 'FirstPrimes.CyclicPowers.odd_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicPowers.lean:193:0: 'FirstPrimes.CyclicPowers.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicPowers.lean:194:0: 'FirstPrimes.CyclicPowers.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3121/3228] Built FirstPrimes.Centered (4.6s)
+ℹ [3122/3228] Built FirstPrimes.Primitive.SplitFixed (6.4s)
+info: FirstPrimes/Primitive/SplitFixed.lean:90:0: 'FirstPrimes.SplitProduct.coprime_fixed' depends on axioms: [propext]
+info: FirstPrimes/Primitive/SplitFixed.lean:91:0: 'FirstPrimes.SplitProduct.failure_fixed_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SplitFixed.lean:92:0: 'FirstPrimes.SplitProduct.failure_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3123/3228] Built FirstPrimes.Primitive.LatticeRadical (3.9s)
+info: FirstPrimes/Primitive/LatticeRadical.lean:123:0: 'LatticeRoots.radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeRadical.lean:124:0: 'LatticeRoots.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3124/3228] Built FirstPrimes.Primitive.CyclicExamples (2.8s)
+info: FirstPrimes/Primitive/CyclicExamples.lean:23:0: 'FirstPrimes.CyclicPowers.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExamples.lean:24:0: 'FirstPrimes.CyclicPowers.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicExamples.lean:25:0: 'FirstPrimes.CyclicPowers.fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3125/3228] Built FirstPrimes.QuadraticMoment (2.3s)
+ℹ [3126/3228] Built FirstPrimes.Primitive.BinaryCyclotomic (6.0s)
+info: FirstPrimes/Primitive/BinaryCyclotomic.lean:261:0: 'FirstPrimes.BinaryCyclotomic.ringCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/BinaryCyclotomic.lean:262:0: 'FirstPrimes.BinaryCyclotomic.traceData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/BinaryCyclotomic.lean:263:0: 'FirstPrimes.BinaryCyclotomic.splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/BinaryCyclotomic.lean:264:0: 'FirstPrimes.BinaryCyclotomic.trace_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3127/3228] Built FirstPrimes.Primitive.SplitArithmetic (5.4s)
+info: FirstPrimes/Primitive/SplitArithmetic.lean:103:0: 'LatticeTrace.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3128/3228] Built FirstPrimes.Primitive.SplitBranch (2.7s)
+ℹ [3129/3228] Built FirstPrimes.Primitive.HighFactor (6.9s)
+info: FirstPrimes/Primitive/HighFactor.lean:102:0: 'FirstPrimes.SplitProduct.high_failure_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighFactor.lean:103:0: 'FirstPrimes.SplitProduct.high_failure_fixed_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighFactor.lean:104:0: 'FirstPrimes.SplitProduct.high_failure_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3130/3228] Built FirstPrimes.SquareCorrection (2.4s)
+ℹ [3131/3228] Built FirstPrimes.Primitive.LatticeGauss (5.3s)
+info: FirstPrimes/Primitive/LatticeGauss.lean:181:0: 'LatticeRoots.prime_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeGauss.lean:182:0: 'LatticeRoots.odd_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeGauss.lean:183:0: 'LatticeRoots.radical_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/LatticeGauss.lean:184:0: 'LatticeRoots.coefficient_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3132/3228] Built FirstPrimes.Primitive.NegFactor (6.8s)
+info: FirstPrimes/Primitive/NegFactor.lean:105:0: 'FirstPrimes.SplitProduct.neg_failure_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NegFactor.lean:106:0: 'FirstPrimes.SplitProduct.neg_failure_fixed_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NegFactor.lean:107:0: 'FirstPrimes.SplitProduct.neg_failure_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3133/3228] Built FirstPrimes.Primitive.SignFactor (4.3s)
+info: FirstPrimes/Primitive/SignFactor.lean:36:0: 'LatticeTrace.factor_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3134/3228] Built FirstPrimes.Primitive.TransferRows (5.5s)
+info: FirstPrimes/Primitive/TransferRows.lean:87:0: 'LatticeTrace.transfer_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3135/3228] Built FirstPrimes.Primitive.CyclicReduction (8.7s)
+info: FirstPrimes/Primitive/CyclicReduction.lean:235:0: 'FirstPrimes.CyclicReduction.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicReduction.lean:236:0: 'FirstPrimes.CyclicReduction.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicReduction.lean:237:0: 'FirstPrimes.CyclicReduction.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicReduction.lean:238:0: 'FirstPrimes.CyclicReduction.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicReduction.lean:239:0: 'FirstPrimes.CyclicReduction.reduction_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3136/3228] Built FirstPrimes.Primitive.HighProduct (4.1s)
+info: FirstPrimes/Primitive/HighProduct.lean:38:0: 'FirstPrimes.SplitProduct.high_product_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3137/3228] Built FirstPrimes.FourTerm (2.5s)
+ℹ [3138/3228] Built FirstPrimes.Primitive.NormDigit (3.1s)
+info: FirstPrimes/Primitive/NormDigit.lean:78:0: 'FirstPrimes.NormDigit.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3139/3228] Built FirstPrimes.Primitive.HighCoeff (3.4s)
+info: FirstPrimes/Primitive/HighCoeff.lean:52:0: 'FirstPrimes.HighCoeff.radicals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3140/3228] Built FirstPrimes.Primitive.NegCoeff (4.5s)
+info: FirstPrimes/Primitive/NegCoeff.lean:87:0: 'FirstPrimes.NegCoeff.radicals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NegCoeff.lean:88:0: 'FirstPrimes.NegCoeff.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3141/3228] Built FirstPrimes.Primitive.NegProduct (3.8s)
+info: FirstPrimes/Primitive/NegProduct.lean:31:0: 'FirstPrimes.SplitProduct.neg_product_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3142/3228] Built FirstPrimes.Primitive.SplitTest (4.0s)
+info: FirstPrimes/Primitive/SplitTest.lean:47:0: 'LatticeTrace.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3143/3228] Built FirstPrimes.Primitive.NormEven (5.5s)
+info: FirstPrimes/Primitive/NormEven.lean:134:0: 'FirstPrimes.SplitProduct.even_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NormEven.lean:135:0: 'FirstPrimes.SplitProduct.even_pos_fixed_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NormEven.lean:136:0: 'FirstPrimes.SplitProduct.even_neg_fixed_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3144/3228] Built FirstPrimes.ResidueMoves (1.6s)
+ℹ [3145/3228] Built FirstPrimes.Primitive.PairBit (4.6s)
+info: FirstPrimes/Primitive/PairBit.lean:64:0: 'LatticeTrace.pair_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3146/3228] Built FirstPrimes.NormalizePair (1.9s)
+ℹ [3147/3228] Built FirstPrimes.Primitive.CyclicPackage (3.8s)
+info: FirstPrimes/Primitive/CyclicPackage.lean:88:0: 'FirstPrimes.CyclicPackage.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CyclicPackage.lean:89:0: 'FirstPrimes.CyclicPackage.setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3148/3228] Built FirstPrimes.Primitive.PairedRows (4.5s)
+info: FirstPrimes/Primitive/PairedRows.lean:86:0: 'LatticeTrace.paired_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3149/3228] Built FirstPrimes.IntervalSum (5.3s)
+✔ [3150/3228] Built FirstPrimes.SieveInterval (1.6s)
+✔ [3151/3228] Built FirstPrimes.FloorBoundary (2.0s)
+ℹ [3152/3228] Built FirstPrimes.Primitive.SignedCompatible (5.8s)
+info: FirstPrimes/Primitive/SignedCompatible.lean:76:0: 'LatticeTrace.neg_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SignedCompatible.lean:77:0: 'LatticeTrace.high_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3153/3228] Built FirstPrimes.IntervalConstant (2.3s)
+✔ [3154/3228] Built FirstPrimes.ClassReduction (1.0s)
+✔ [3155/3228] Built FirstPrimes.AdjoinedClasses (1.6s)
+✔ [3156/3228] Built FirstPrimes.UnitOrbit (1.5s)
+✔ [3157/3228] Built FirstPrimes.ExceptionalOrbit (1.9s)
+✔ [3158/3228] Built FirstPrimes.ExceptionalScale (2.1s)
+✔ [3159/3228] Built FirstPrimes.ExceptionalEnd (2.3s)
+✔ [3160/3228] Built FirstPrimes.PathCancel (1.8s)
+✔ [3161/3228] Built FirstPrimes.PathEight (2.1s)
+✔ [3162/3228] Built FirstPrimes.ColumnPath (1.9s)
+✔ [3163/3228] Built FirstPrimes.BuildPath (2.3s)
+✔ [3164/3228] Built FirstPrimes.WeightPath (1.8s)
+✔ [3165/3228] Built FirstPrimes.PeriodBridge (1.8s)
+✔ [3166/3228] Built FirstPrimes.DedekindMod (2.4s)
+✔ [3167/3228] Built FirstPrimes.IntegerPeriod (2.8s)
+✔ [3168/3228] Built FirstPrimes.Eleven (1.4s)
+✔ [3169/3228] Built FirstPrimes.GridBoundary (1.9s)
+✔ [3170/3228] Built FirstPrimes.GridLaw (1.8s)
+✔ [3171/3228] Built FirstPrimes.EdgeLaw (2.1s)
+✔ [3172/3228] Built FirstPrimes.EndpointLaw (2.1s)
+✔ [3173/3228] Built FirstPrimes.PathTen (1.8s)
+✔ [3174/3228] Built FirstPrimes.SignPeriod (1.5s)
+✔ [3175/3228] Built FirstPrimes.DedekindEval (1.9s)
+✔ [3176/3228] Built FirstPrimes.PeriodExamples (2.5s)
+✔ [3177/3228] Built FirstPrimes.DoubleCorr (1.8s)
+✔ [3178/3228] Built FirstPrimes.PeriodDifference (2.1s)
+✔ [3179/3228] Built FirstPrimes.BinaryPeriod (1.9s)
+✔ [3180/3228] Built FirstPrimes.ParityIsolation (2.3s)
+✔ [3181/3228] Built FirstPrimes.FiberCorrelation (2.8s)
+✔ [3182/3228] Built FirstPrimes.PrimeInversion (1.8s)
+✔ [3183/3228] Built FirstPrimes.ShortShifts (2.2s)
+✔ [3184/3228] Built FirstPrimes.UnitPeel (2.9s)
+✔ [3185/3228] Built FirstPrimes.KernelLifts (2.6s)
+✔ [3186/3228] Built FirstPrimes.ParityObstruction (2.1s)
+✔ [3187/3228] Built FirstPrimes.NoReducedSigns (1.8s)
+✔ [3188/3228] Built FirstPrimes.SignAudit (4.1s)
+✔ [3189/3228] Built FirstPrimes.PrimeSignAudit (3.1s)
+✔ [3190/3228] Built FirstPrimes.DropThree (4.4s)
+✔ [3191/3228] Built FirstPrimes.PowerSigns (11s)
+✔ [3192/3228] Built FirstPrimes.AllSigns (2.1s)
+✔ [3193/3228] Built FirstPrimes.Sampling (1.9s)
+✔ [3194/3228] Built FirstPrimes.Assembly (1.7s)
+✔ [3195/3228] Built FirstPrimes.Window (2.0s)
+✔ [3196/3228] Built FirstPrimes.TraceUnits (2.8s)
+✔ [3197/3228] Built FirstPrimes.JacobiReduction (3.4s)
+✔ [3198/3228] Built FirstPrimes.OddGauss (3.6s)
+✔ [3199/3228] Built FirstPrimes.ExplicitComparison (2.7s)
+✔ [3200/3228] Built FirstPrimes.NormLayer (2.7s)
+✔ [3201/3228] Built FirstPrimes.TraceQuotient (3.6s)
+✔ [3202/3228] Built FirstPrimes.CycloProduct (3.3s)
+✔ [3203/3228] Built FirstPrimes.PhaseComparison (2.8s)
+✔ [3204/3228] Built FirstPrimes.LatticeBridge (2.9s)
+✔ [3205/3228] Built FirstPrimes.TracePlaces (4.7s)
+ℹ [3206/3228] Built FirstPrimes.Primitive.CycloFixed (5.9s)
+info: FirstPrimes/Primitive/CycloFixed.lean:151:0: 'FirstPrimes.CycloFixed.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CycloFixed.lean:152:0: 'FirstPrimes.CycloFixed.po_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CycloFixed.lean:153:0: 'FirstPrimes.CycloFixed.pf_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3207/3228] Built FirstPrimes.Primitive.NormRoot (4.0s)
+info: FirstPrimes/Primitive/NormRoot.lean:96:0: 'FirstPrimes.CycloFixed.norm_root_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NormRoot.lean:97:0: 'FirstPrimes.CycloFixed.norm_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3208/3228] Built FirstPrimes.Primitive.NormCenter (3.4s)
+info: FirstPrimes/Primitive/NormCenter.lean:42:0: 'FirstPrimes.CycloFixed.norm_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3209/3228] Built FirstPrimes.Primitive.CycloPlaces (8.5s)
+info: FirstPrimes/Primitive/CycloPlaces.lean:146:0: 'FirstPrimes.CycloFixed.degree_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CycloPlaces.lean:147:0: 'FirstPrimes.CycloFixed.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CycloPlaces.lean:148:0: 'FirstPrimes.CycloFixed.full_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3210/3228] Built FirstPrimes.Primitive.NormCore (2.4s)
+ℹ [3211/3228] Built FirstPrimes.Primitive.NormTrace (4.0s)
+info: FirstPrimes/Primitive/NormTrace.lean:53:0: 'FirstPrimes.CycloFixed.trace_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3212/3228] Built FirstPrimes.Primitive.NormMaps (4.7s)
+info: FirstPrimes/Primitive/NormMaps.lean:45:0: 'FirstPrimes.CycloFixed.rho_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NormMaps.lean:46:0: 'FirstPrimes.CycloFixed.nonunit_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3213/3228] Built FirstPrimes.Primitive.GeneralFamilies (9.6s)
+info: FirstPrimes/Primitive/GeneralFamilies.lean:49:0: 'FirstPrimes.GeneralFamilies.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/GeneralFamilies.lean:101:0: 'FirstPrimes.GeneralFamilies.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/GeneralFamilies.lean:102:0: 'FirstPrimes.GeneralFamilies.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3214/3228] Built FirstPrimes.Primitive.FourFamilies (13s)
+info: FirstPrimes/Primitive/FourFamilies.lean:99:0: 'FirstPrimes.FourFamilies.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourFamilies.lean:100:0: 'FirstPrimes.FourFamilies.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourFamilies.lean:101:0: 'FirstPrimes.FourFamilies.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourFamilies.lean:102:0: 'FirstPrimes.FourFamilies.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/FourFamilies.lean:103:0: 'FirstPrimes.FourFamilies.twentyFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3215/3228] Built FirstPrimes.Primitive.NormLink (8.3s)
+info: FirstPrimes/Primitive/NormLink.lean:63:0: 'FirstPrimes.CycloFixed.exclude_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3216/3228] Built FirstPrimes.Primitive.GeneralPowers (8.6s)
+info: FirstPrimes/Primitive/GeneralPowers.lean:77:0: 'FirstPrimes.GeneralPowers.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/GeneralPowers.lean:78:0: 'FirstPrimes.GeneralPowers.explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/GeneralPowers.lean:79:0: 'FirstPrimes.GeneralPowers.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/GeneralPowers.lean:80:0: 'FirstPrimes.GeneralPowers.fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3217/3228] Built FirstPrimes.Primitive.NormInput (4.3s)
+info: FirstPrimes/Primitive/NormInput.lean:64:0: 'FirstPrimes.CycloFixed.plus_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NormInput.lean:65:0: 'FirstPrimes.CycloFixed.minus_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3218/3228] Built FirstPrimes.Primitive.CheckFamilies (5.5s)
+info: FirstPrimes/Primitive/CheckFamilies.lean:49:0: 'FirstPrimes.FourFamilies.all_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CheckFamilies.lean:50:0: 'FirstPrimes.FourFamilies.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3219/3228] Built FirstPrimes.Primitive.PairModel (7.9s)
+info: FirstPrimes/Primitive/PairModel.lean:82:0: 'FirstPrimes.PairModel.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/PairModel.lean:83:0: 'FirstPrimes.PairModel.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3220/3228] Built FirstPrimes.Primitive.SignedModels (5.4s)
+info: FirstPrimes/Primitive/SignedModels.lean:50:0: 'FirstPrimes.SignedModels.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SignedModels.lean:51:0: 'FirstPrimes.SignedModels.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3221/3228] Built FirstPrimes.Primitive.HighDigit (11s)
+info: FirstPrimes/Primitive/HighDigit.lean:93:0: 'FirstPrimes.HighDigit.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighDigit.lean:94:0: 'FirstPrimes.HighDigit.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighDigit.lean:95:0: 'FirstPrimes.HighDigit.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighDigit.lean:96:0: 'FirstPrimes.HighDigit.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighDigit.lean:97:0: 'FirstPrimes.HighDigit.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighDigit.lean:98:0: 'FirstPrimes.HighDigit.every' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3222/3228] Built FirstPrimes.Primitive.NormSixteen (12s)
+info: FirstPrimes/Primitive/NormSixteen.lean:146:0: 'FirstPrimes.NormSixteen.positive_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NormSixteen.lean:147:0: 'FirstPrimes.NormSixteen.positive_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NormSixteen.lean:148:0: 'FirstPrimes.NormSixteen.negative_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/NormSixteen.lean:149:0: 'FirstPrimes.NormSixteen.negative_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3223/3228] Built FirstPrimes.Primitive.SignedCutoffs (5.9s)
+info: FirstPrimes/Primitive/SignedCutoffs.lean:46:0: 'FirstPrimes.SignedCutoffs.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/SignedCutoffs.lean:47:0: 'FirstPrimes.SignedCutoffs.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3224/3228] Built FirstPrimes.Primitive.HighDigitChecks (5.7s)
+info: FirstPrimes/Primitive/HighDigitChecks.lean:35:0: 'FirstPrimes.HighDigit.all_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighDigitChecks.lean:36:0: 'FirstPrimes.HighDigit.negative_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighDigitChecks.lean:93:0: 'FirstPrimes.HighDigit.fourth_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/HighDigitChecks.lean:94:0: 'FirstPrimes.HighDigit.rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3225/3228] Built FirstPrimes.Primitive.CheckNorm (5.8s)
+info: FirstPrimes/Primitive/CheckNorm.lean:53:0: 'FirstPrimes.NormSixteen.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CheckNorm.lean:54:0: 'FirstPrimes.NormSixteen.example_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3226/3228] Built FirstPrimes.Primitive.CheckSigned (11s)
+info: FirstPrimes/Primitive/CheckSigned.lean:74:0: 'FirstPrimes.CheckSigned.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CheckSigned.lean:75:0: 'FirstPrimes.CheckSigned.square_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CheckSigned.lean:76:0: 'FirstPrimes.CheckSigned.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CheckSigned.lean:77:0: 'FirstPrimes.CheckSigned.example_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstPrimes/Primitive/CheckSigned.lean:78:0: 'FirstPrimes.CheckSigned.example_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3227/3228] Built FirstPrimes (2.7s)
+Build completed successfully (3228 jobs).
+'Review.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourFamilies.all_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CheckSigned.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HighDigit.negative_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HighDigit.real_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+Excluded 21 compiler-generated unsafe recursion helpers
+Reused 2 same-name, same-type theorems already in dependencies
+Replaying 4033 declarations from 195 modules including the library root
+Axioms in the full replayed library: #[Classical.choice, propext, Quot.sound]
+Kernel replay passed, including CheckSigned.eventual, CheckSigned.square_eventual and HighDigit.every
+Verified NormSixteen.signed and NormSixteen.example_both
