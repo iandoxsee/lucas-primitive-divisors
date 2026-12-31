@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f9f8f2">
+<title>When do new primes appear? · Lucas sequences · Ian Doxsee</title>
+<meta name="description" content="An illustrated guide to a Lean proof that every sufficiently late term in several families of Lucas sequences introduces a new prime to an odd power.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%230d554e'/%3E%3Cpath fill='none' stroke='white' d='M20 4L34 28H6ZM20 36L6 12H34Z'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#152d2a;--muted:#53665f;--teal:#0c5a51;--rust:#ac4525;--paper:#f9f8f2;--line:#cfd6cd;--wash:#eaf1ea;--serif:"Times New Roman",Times,"Liberation Serif",serif;--sans:"Helvetica Neue",Arial,sans-serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-padding-top:32px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--rust)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+svg{display:block}
+main,header,footer{width:min(1160px,88%);margin:auto}
+header,header nav,.brand,.actions,.github,.cta,.eyebrow,figcaption,.prooflink,.topline,.source,footer{display:flex;align-items:center}
+header{height:88px;justify-content:space-between;border-bottom:1px solid var(--line)}
+header a, .actions a,.contents a,footer a{text-decoration:none;color:inherit}
+.brand{font:600 25px var(--serif);letter-spacing:-.8px;gap:12px}
+.brand svg{width:36px;color:var(--teal)}
+header nav{gap:34px;font-size:14px;font-weight:500}
+.github{gap:7px;padding-left:27px;border-left:1px solid var(--line)}
+.arrow{width:17px;height:17px;flex-shrink:0}
+.hero{display:grid;grid-template-columns:1.13fr 1fr;align-items:center;gap:3%;padding:49px 0 53px;border-bottom:1px solid #9cb1a6}
+.eyebrow,.label,.kicker,.caption,.prooflink{font:600 12px/1.5 var(--mono);letter-spacing:1.45px;text-transform:uppercase}
+.eyebrow{color:var(--rust);gap:13px}
+.eyebrow:before{content:"";width:36px;height:1.5px;background:currentColor}
+h1,h2,h3,p,figure{margin:0}
+h1{font:400 clamp(66px,6.85vw,95px)/.99 var(--serif);letter-spacing:-.054em;margin:24px 0 22px;color:#122e2a}
+h1 em{color:var(--teal);font-weight:400}
+.intro{max-width:505px;color:#41534d;font-size:clamp(18px,1.47vw,21px);line-height:1.52;letter-spacing:-.28px}
+.actions{gap:25px;margin-top:31px;font-size:15px;font-weight:500}
+.cta{gap:24px;background:var(--teal);color:white!important;padding:14px 20px;border-radius:5px}
+.cta:hover{background:#103e37}
+.shortcut{display:flex;gap:10px;align-items:center;border-bottom:1px solid #849d94;padding:3px 0}
+.shortcut:hover{border-color:currentColor}
+.orbit{width:min(100%,462px);margin:auto;overflow:visible}
+figcaption{justify-content:center;gap:9px;font-size:13px;color:var(--muted);margin-top:17px;line-height:1.45}
+figcaption .caption{font-size:11px;color:var(--teal);letter-spacing:1px}
+.dot{width:8px;height:8px;display:inline-block;border-radius:50%;background:#c4542e;margin-left:3px}
+.reader{display:grid;grid-template-columns:24% minmax(0,1fr);gap:8%;padding:64px 0 88px;position:relative}
+.contents{align-self:start;position:sticky;top:32px;padding-right:14px}
+.label{color:var(--teal);font-size:11.5px;margin-bottom:16px}
+.modes{display:flex;background:#ebece5;padding:4px;gap:3px;border-radius:7px;max-width:238px}
+.modes a{flex:1;text-align:center;font-size:13px;line-height:20px;padding:7px 0;color:var(--muted);border-radius:5px}
+.modes a[aria-current=true]{background:#fffefa;color:var(--teal);font-weight:600;box-shadow:0 1px 4px #182c251c}
+.modes a:hover,.chapters a:hover{color:var(--rust)}
+.chapters{display:grid;gap:3px;margin:26px 0}
+.chapters a{display:flex;gap:14px;align-items:baseline;font-size:14.5px;padding:8px 0;color:var(--muted)}
+.chapters span{font:12px var(--mono);color:#6c8077}
+.chapters a[aria-current]{font-weight:600;color:var(--teal)}
+.chapters a[aria-current] span,.kicker{color:var(--rust)}
+.verified{display:flex;gap:9px;align-items:center;width:fit-content;font-size:13px;border-top:1px solid var(--line);padding-top:21px;color:var(--teal)!important}
+.verified svg{width:17px}
+article{max-width:756px;min-width:0;font-size:18px;line-height:1.7;color:#2b3e39}
+section+section{margin-top:52px;padding-top:51px;border-top:1px solid var(--line);scroll-margin-top:-18px}
+h2,h3{font:400 clamp(37px,3.7vw,53px)/1.08 var(--serif);letter-spacing:-.04em;color:var(--ink);margin:12px 0 20px}
+h3{font-size:30px;letter-spacing:-.025em;margin:32px 0 10px}
+p+p,figure+p,table+p,.equation+p,details+p{margin-top:18px}
+article p{max-width:69ch}
+.math,.equation,.calc,td.num{font:1.16em/1.4 var(--serif);font-variant-numeric:lining-nums tabular-nums}
+.math{white-space:nowrap}
+sup,sub{font-size:.71em;line-height:0}
+.equation,.calc{display:flex;justify-content:center;align-items:center;gap:8px 20px;flex-wrap:wrap;font-size:clamp(22px,2vw,29px);color:var(--teal);margin:25px 0;padding:23px 14px;background:var(--wash);border-radius:5px}
+.equation span,.calc span{white-space:nowrap}
+.calc{background:none;gap:8px 14px;border-block:1px solid var(--line);border-radius:0}
+.calc b{color:var(--rust);font-weight:normal}
+.calc span small{display:block;font:12px/1.5 var(--sans);color:var(--muted);text-align:center}
+table{width:100%;border-collapse:collapse;margin:26px 0 18px;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font:600 12px/1.4 var(--sans);color:var(--muted);background:#eeefe8}
+td{font-size:16px}
+td.num{font-size:21px}
+.pass,.fail{font-weight:600;font-size:15px}
+.pass{color:var(--teal)}
+.fail{color:var(--rust)}
+.callout{border-left:3px solid var(--teal);padding:0 0 0 24px;margin:30px 0;color:var(--teal);font:26px/1.35 var(--serif)}
+.prooflink{width:fit-content;gap:8px;letter-spacing:.4px;font-size:12px;margin-top:23px;text-decoration:none}
+.prooflink:hover{text-decoration:underline}
+details{border-block:1px solid var(--line);margin-top:24px;font-size:16px}
+summary{cursor:pointer;padding:15px 0;color:var(--teal);font-weight:600}
+details p:last-child{margin-bottom:20px}
+.bounds{padding:24px 0 18px}
+.bounds svg{width:100%;height:auto}
+.bounds figcaption{display:block;margin-top:8px;text-align:left;font-size:14px}
+.source{padding:16px 0;gap:18px;border-bottom:1px solid var(--line);text-decoration:none;justify-content:space-between;font-size:16px;font-weight:600}
+.resources{margin:16px 0 28px;border-top:1px solid var(--line)}
+.credit{font:15px/1.6 var(--sans);color:var(--muted)}
+footer{justify-content:space-between;padding:25px 0 36px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer a{display:flex;align-items:center;gap:7px}
+.short-only{display:none}
+html.brief .full-only{display:none}
+html.brief .short-only{display:block}
+.skip{position:absolute;left:10px;top:-90px;padding:10px;background:white}
+.skip:focus{top:12px}
+@media(max-width:990px){
+main,header,footer{width:90%}
+.hero{padding:52px 0}
+.actions{gap:16px;font-size:14px}
+.cta{padding:13px 15px;gap:12px}
+h1{font-size:7.15vw}
+.reader{gap:5%;grid-template-columns:25% minmax(0,1fr)}
+.contents{padding-right:0}
+.chapters a{gap:8px;font-size:13px}
+.modes a{font-size:12px}
+figcaption{font-size:12px;gap:6px;flex-wrap:wrap}
+}
+@media(max-width:760px){
+main,header,footer{width:min(89%,590px)}
+header{height:69px}
+.brand{font-size:22px;gap:8px}
+.brand svg{width:30px}
+header nav>a:not(.github){display:none}
+.github{border:0;padding:0;gap:4px}
+.hero{display:block;padding:42px 0 30px}
+h1{font-size:clamp(51px,12.35vw,76px);margin:19px 0}
+.eyebrow{font-size:10.5px}
+.intro{font-size:17px}
+.actions{margin-top:24px;gap:20px}
+.orbit{margin-top:33px;width:min(96%,365px)}
+figcaption{margin-top:12px;font-size:12px}
+.reader{display:block;padding:26px 0 52px}
+.contents{position:static;display:flex;align-items:center;justify-content:space-between;margin-bottom:37px}
+.label,.chapters{display:none}
+.modes{width:58%;max-width:226px}
+.modes a{font-size:13px}
+.verified{padding:0;border:0;font-size:12px;gap:6px}
+article{font-size:17px;line-height:1.65}
+h2{font-size:36px}
+h3{font-size:27px}
+.callout{font-size:23px;padding-left:17px}
+th,td{padding:10px 6px}
+td,td.pass,td.fail{font-size:14px}
+td.num{font-size:18px}
+.equation,.calc{font-size:22px;padding:18px 6px;gap:6px 13px}
+.calc span small{font-size:10px}
+section+section{padding-top:35px;margin-top:36px;scroll-margin-top:-4px}
+}
+@media(max-width:390px){.actions{font-size:13px;gap:13px}.cta{padding:12px;gap:8px}.brand{font-size:20px}.github{font-size:13px}.modes a{font-size:12px}.equation{font-size:20px}figcaption .caption{font-size:10px}td.num{font-size:16px}}
+@media print{body{background:white}header nav,.actions,.contents,footer,.skip,.prooflink{display:none}.hero{padding:10px 0;display:grid}.reader{display:block;padding-top:24px}.orbit{width:90%}h1{font-size:44px}article{font-size:12pt}section+section{padding-top:18px;margin-top:18px}h2{font-size:27px}figure,table,.equation,.calc,.callout{break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" fill="none" stroke-width="1.8"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7" stroke="currentColor" fill="none" stroke-width="1.8"/></symbol>
+</defs></svg>
+<a class="skip" href="#proof">Skip to explanation</a>
+<header>
+<a class="brand" href="#top"><svg viewBox="-20 -20 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45"><circle r="18"/><path id="petal" d="M0-18 15.59 9H-15.59Z"/><use href="#petal" transform="rotate(30)"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(90)"/><circle r="2.6" fill="#c4542e" stroke="none"/></svg>Lucas sequences</a>
+<nav aria-label="Site"><a href="#proof">The proof</a><a href="#results">Results</a><a href="#verification">Verification</a><a class="github" href="https://github.com/iandoxsee/lucas-primitive-divisors">GitHub <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a></nav>
+</header>
+<main>
+<div class="hero">
+<div>
+<div class="eyebrow">Number theory &nbsp; / &nbsp; Ian Doxsee</div>
+<h1>When do new<br><em>primes appear?</em></h1>
+<p class="intro">For entire families of Lucas sequences, every sufficiently late term introduces a new prime to an odd power. How can we prove that without finding the primes?</p>
+<div class="actions"><a class="cta" data-mode="full" href="#proof">Read the proof <svg class="arrow" aria-hidden="true"><use href="#down"/></svg></a><a class="shortcut" data-mode="short" href="?view=short#proof">Short version <svg class="arrow" aria-hidden="true"><use href="#down"/></svg></a></div>
+</div>
+<figure>
+<svg class="orbit" viewBox="-245 -238 490 476" role="img" aria-labelledby="orbit-title orbit-desc">
+<title id="orbit-title">The 36th roots of unity</title>
+<desc id="orbit-desc">Thirty-six evenly spaced points on a circle. The twelve orange points have labels coprime to 36. Each generates all thirty-six points by repeated multiplication. Chords connect points at several fixed step sizes.</desc>
+<defs><g id="web">
+<path d="M0 -202V-207 M0 -188V-193" stroke="#376862" stroke-width=".85"/>
+<path d="M0 -190L-145.55 -122.13" stroke="#4a948b" stroke-opacity="0.4" stroke-width="0.85"/>
+<path d="M0 -190L-178.54 -64.98" stroke="#127069" stroke-opacity="0.48" stroke-width="0.9"/>
+<path d="M0 -190L-187.11 32.99" stroke="#0d645f" stroke-opacity="0.56" stroke-width="0.85"/>
+<path d="M0 -190L-164.54 95.00" stroke="#246960" stroke-opacity="0.6" stroke-width="0.8"/>
+<path d="M0 -190L-122.13 145.55" stroke="#12615a" stroke-opacity="0.68" stroke-width="0.85"/>
+<path d="M0 -190L-95.00 164.54" stroke="#176059" stroke-opacity="0.7" stroke-width="0.82"/>
+</g></defs>
+<g fill="none" stroke="#408178"><circle r="215" stroke-dasharray="1 5" stroke-width="1.3" opacity=".7"/><circle r="201" stroke-width=".8"/><circle r="190" stroke-width="1.1"/><path d="M-201 0H201M0 -201V201" stroke-width=".6" opacity=".6" stroke-dasharray="4 5"/><circle r="42" stroke-width=".6" stroke-dasharray="1.6 3"/><circle r="2" fill="#125851"/></g>
+<use href="#web" transform="rotate(0)"/>
+<use href="#web" transform="rotate(-10)"/>
+<use href="#web" transform="rotate(-20)"/>
+<use href="#web" transform="rotate(-30)"/>
+<use href="#web" transform="rotate(-40)"/>
+<use href="#web" transform="rotate(-50)"/>
+<use href="#web" transform="rotate(-60)"/>
+<use href="#web" transform="rotate(-70)"/>
+<use href="#web" transform="rotate(-80)"/>
+<use href="#web" transform="rotate(-90)"/>
+<use href="#web" transform="rotate(-100)"/>
+<use href="#web" transform="rotate(-110)"/>
+<use href="#web" transform="rotate(-120)"/>
+<use href="#web" transform="rotate(-130)"/>
+<use href="#web" transform="rotate(-140)"/>
+<use href="#web" transform="rotate(-150)"/>
+<use href="#web" transform="rotate(-160)"/>
+<use href="#web" transform="rotate(-170)"/>
+<use href="#web" transform="rotate(-180)"/>
+<use href="#web" transform="rotate(-190)"/>
+<use href="#web" transform="rotate(-200)"/>
+<use href="#web" transform="rotate(-210)"/>
+<use href="#web" transform="rotate(-220)"/>
+<use href="#web" transform="rotate(-230)"/>
+<use href="#web" transform="rotate(-240)"/>
+<use href="#web" transform="rotate(-250)"/>
+<use href="#web" transform="rotate(-260)"/>
+<use href="#web" transform="rotate(-270)"/>
+<use href="#web" transform="rotate(-280)"/>
+<use href="#web" transform="rotate(-290)"/>
+<use href="#web" transform="rotate(-300)"/>
+<use href="#web" transform="rotate(-310)"/>
+<use href="#web" transform="rotate(-320)"/>
+<use href="#web" transform="rotate(-330)"/>
+<use href="#web" transform="rotate(-340)"/>
+<use href="#web" transform="rotate(-350)"/>
+<circle cx="-0.00" cy="-190.00" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="-0.00" y="-225.00" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">0</text>
+<circle cx="-32.99" cy="-187.11" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-64.98" cy="-178.54" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-95.00" cy="-164.54" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="-115.00" y="-194.19" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">3</text>
+<circle cx="-122.13" cy="-145.55" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-145.55" cy="-122.13" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-164.54" cy="-95.00" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="-199.19" y="-110.00" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">6</text>
+<circle cx="-178.54" cy="-64.98" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-187.11" cy="-32.99" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-190.00" cy="-0.00" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="-230.00" y="5.00" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">9</text>
+<circle cx="-187.11" cy="32.99" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-178.54" cy="64.98" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-164.54" cy="95.00" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="-199.19" y="120.00" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">12</text>
+<circle cx="-145.55" cy="122.13" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-122.13" cy="145.55" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-95.00" cy="164.54" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="-115.00" y="204.19" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">15</text>
+<circle cx="-64.98" cy="178.54" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-32.99" cy="187.11" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="-0.00" cy="190.00" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="-0.00" y="235.00" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">18</text>
+<circle cx="32.99" cy="187.11" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="64.98" cy="178.54" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="95.00" cy="164.54" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="115.00" y="204.19" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">21</text>
+<circle cx="122.13" cy="145.55" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="145.55" cy="122.13" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="164.54" cy="95.00" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="199.19" y="120.00" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">24</text>
+<circle cx="178.54" cy="64.98" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="187.11" cy="32.99" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="190.00" cy="0.00" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="230.00" y="5.00" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">27</text>
+<circle cx="187.11" cy="-32.99" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="178.54" cy="-64.98" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="164.54" cy="-95.00" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="199.19" y="-110.00" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">30</text>
+<circle cx="145.55" cy="-122.13" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="122.13" cy="-145.55" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="95.00" cy="-164.54" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<text x="115.00" y="-194.19" text-anchor="middle" font-size="15" font-family="Georgia,serif" fill="#25524d">33</text>
+<circle cx="64.98" cy="-178.54" r="4.3" fill="#105750" stroke="#faf9f3" stroke-width="1.5"/>
+<circle cx="32.99" cy="-187.11" r="6.4" fill="#c4542e" stroke="#faf9f3" stroke-width="1.5"/>
+</svg><figcaption><span class="caption">Fig. 01</span> The 36th roots of unity <span class="dot"></span> 12 primitive roots</figcaption>
+</figure>
+</div>
+<div class="reader" id="proof">
+<aside class="contents" aria-label="Reading options">
+<div class="label">Reading mode</div>
+<nav class="modes" aria-label="Explanation length"><a data-mode="full" href="#proof" aria-current="true">Full guide</a><a data-mode="short" href="?view=short#proof">Short guide</a></nav>
+<nav class="chapters" aria-label="In this article">
+<a href="#question" aria-current="location"><span>01</span>The question</a>
+<a href="#square"><span>02</span>Isolating a square</a>
+<a href="#lattice"><span>03</span>The hidden structure</a>
+<a href="#bounds"><span>04</span>Bounding the index</a>
+<a href="#results"><span>05</span>What we proved</a>
+<a href="#verification"><span>06</span>Checking the proof</a>
+</nav>
+<a class="verified" href="#verification"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="9" cy="9" r="7.8"/><path d="m5 9 3 3 5-6"/></svg>Verified in Lean</a>
+</aside>
+<article>
+<section id="question">
+<div class="kicker">01 / The question</div>
+<h2>What counts as a new prime?</h2>
+<p>Start with 0 and 1. To get the next number, triple the last one and add eight times the one before it. The sequence begins <span class="math">0, 1, 3, 17, 75, 361, 1683, …</span></p>
+<p class="full-only">At position 4 we meet a new prime, 5. There’s a catch. It occurs twice in 75. We want a prime that appears for the first time and occurs an <strong>odd</strong> number of times. One copy counts. So do three or five.</p>
+<p class="short-only">We want a prime that appears for the first time and occurs an <strong>odd</strong> number of times. At position 4 the new prime 5 occurs twice, so it fails the test.</p>
+<table aria-label="Prime factorizations for the first six positive positions">
+<thead><tr><th scope="col">Index</th><th scope="col">Term</th><th scope="col">Factors</th><th scope="col">New, odd power?</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>1</td><td>—</td><td>—</td></tr>
+<tr><td>2</td><td>3</td><td class="num">3</td><td class="pass">Yes · 3</td></tr>
+<tr><td>3</td><td>17</td><td class="num">17</td><td class="pass">Yes · 17</td></tr>
+<tr><td>4</td><td>75</td><td class="num">3 × 5²</td><td class="fail">No · 5²</td></tr>
+<tr><td>5</td><td>361</td><td class="num">19²</td><td class="fail">No · 19²</td></tr>
+<tr><td>6</td><td>1,683</td><td class="num">3² × 11 × 17</td><td class="pass">Yes · 11</td></tr>
+</tbody></table>
+<p class="full-only">Position 6 succeeds. We’ve seen 3 and 17 before, but 11 is new and appears once. Could the failures at positions 4 and 5 keep happening forever?</p>
+
+<h3 class="full-only">One rule, many sequences</h3>
+<p>Choose two integers <i>P</i> and <i>Q</i> and keep them fixed. Write <span class="math"><i>U</i><sub>n</sub></span> for the term at position <i>n</i>. A Lucas sequence follows this rule.</p>
+<div class="equation"><span><i>U</i><sub>0</sub> = 0, &nbsp;<i>U</i><sub>1</sub> = 1</span><span><i>U</i><sub>n+2</sub> = <i>P U</i><sub>n+1</sub> − <i>Q U</i><sub>n</sub></span></div>
+<p>Here <span class="math"><i>P</i> = 3</span> and <span class="math"><i>Q</i> = −8</span>. We require that <i>P</i> and <i>Q</i> share no prime factor and that the discriminant <span class="math">Δ = <i>P</i>² − 4<i>Q</i></span> be positive. We exclude primes dividing Δ, which is 41 in our example.</p>
+<p class="callout">If 4 divides <i>Q</i> and 16 does not, then from some position onward, every term passes the test.</p>
+<p class="full-only">The starting position can depend on the sequence. We’ll prove it exists by asking what a failure would force, then showing that those consequences put an upper limit on the position of any failure.</p>
+</section>
+<section id="square">
+<div class="kicker">02 / Isolating a square</div>
+<h2>Separate the old primes from the new</h2>
+<p>When a prime first divides a term at position 7, it returns precisely at positions 14, 21, 28 and so on. The same rule holds for any first position. This tells us where to look for inherited factors.</p>
+<div class="full-only">
+<p>Group the factors of each term by the divisors of its position. Write <span class="math"><i>C</i><sub>d</sub></span> for the piece assigned to divisor <i>d</i>. At position 12 we have</p>
+<div class="equation"><span><i>U</i><sub>12</sub> = <i>C</i><sub>2</sub> <i>C</i><sub>3</sub> <i>C</i><sub>4</sub> <i>C</i><sub>6</sub> <i>C</i><sub>12</sub></span></div>
+<p>We can work out the last piece, called the <em>cyclotomic factor</em>, by dividing out the earlier ones. For our example at position 4, we divide 75 by 3.</p>
+</div>
+<p class="short-only">Dividing out the pieces assigned to earlier divisors leaves a final piece called <span class="math"><i>C</i><sub>n</sub></span>. At position 4 we divide 75 by 3.</p>
+<div class="calc"><span>75<small>term</small></span>÷<span>3<small>earlier factor</small></span>=<span><b>25 = 5²</b><small>final piece</small></span></div>
+<p class="full-only">That square is the clue. If every new prime occurs an even number of times, the new part must be a square. But the final piece can still contain an old prime. At position 6 it is <span class="math">1683 ÷ (3 × 17) = 33</span>. The 3 is old.</p>
+<div class="full-only">
+<h3>Could one old prime spoil the argument?</h3>
+<p>Suppose a position <i>n</i> greater than 3 fails. The recurrence puts sharp limits on the extra primes that could remain. Any such prime must divide <i>n</i>. There can be at most one, and it must occur exactly once in the final piece. Calling it <i>p</i>, we have just two candidates.</p>
+<div class="equation"><span>|<i>C</i><sub>n</sub>| = <i>y</i>²</span><span>or</span><span>|<i>C</i><sub>n</sub>| = <i>p y</i>²</span></div>
+<p>To rule out the second, we look at every <span class="math"><i>n</i>/<i>p</i></span>th term and divide by the first positive term in that sample. The result follows another Lucas recurrence. We choose a term of this new sequence whose remainder modulo <i>p</i> cannot be a square.</p>
+<p>Now we evaluate the same arithmetic test, called a Jacobi symbol, in two ways. The recurrence and quadratic reciprocity give +1. The proposed factorization gives −1 or 0, because a square factor cannot turn the nonsquare contribution of <i>p</i> into +1. So the second candidate is impossible.</p>
+</div>
+<p class="short-only">At position 6 the final piece is 33, which still contains the old prime 3. There is at most one such prime, and it has to divide the index. A square test from quadratic reciprocity rules it out whenever the position fails.</p>
+<p class="callout">For <i>n</i> greater than 3, a failure forces |<i>C</i><sub>n</sub>| to be a square with no prime factor in common with <i>n</i>.</p>
+<a class="prooflink" href="https://github.com/iandoxsee/lucas-primitive-divisors/blob/main/docs/square-criterion.md">The square criterion <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a>
+</section>
+<section id="lattice">
+<div class="kicker">03 / The hidden structure</div>
+<h2>A square root we can work with</h2>
+<p>Think of the circle at the top of this page. Taking steps of 5 around 36 points visits every point before returning to the start. Steps of 6 visit just six. The orange points mark all the step sizes that visit every point.</p>
+<p>These points represent <em>roots of unity</em>. They encode the same divisibility patterns that we used to isolate the final piece. Allowing them in our calculations lets us split that piece into smaller factors.</p>
+<p class="short-only">We separate the supposed square into two coprime factors, absorbing any sign into the second.</p>
+<div class="full-only">
+<p>For positive <i>Q</i>, it’s the same idea as allowing √2 so that we can split <span class="math"><i>x</i>² − 2</span> into <span class="math">(<i>x</i> + √2)(<i>x</i> − √2)</span>. Pairing opposite directions around the circle gives real quantities. We choose one factor <i>A</i> and put the remaining factors, with any necessary sign, into <i>B</i>.</p>
+<p>The previous step matters here. If two different roots become indistinguishable when we take remainders, the offending prime would have to divide the index. We have already ruled out such primes in a failed final piece. Together with a check on each pair of factors, this lets us separate <i>A</i> from <i>B</i>.</p>
+</div>
+<div class="equation"><span><i>AB</i> = <i>y</i>²</span><span>with <i>A</i> and <i>B</i> coprime</span></div>
+<p>For ordinary positive integers this would make <i>A</i> and <i>B</i> squares. In the larger number system, unique factorization can fail. We need a way to use the square without assuming we can take its factors’ square roots.</p>
+<p>Take all combinations of multiples of <i>A</i> and <i>y</i>. This collection is called an <em>ideal</em>, written <span class="math"><i>J</i> = (<i>A</i>, <i>y</i>)</span>. Multiplying the collection by itself gives</p>
+<div class="equation"><span><i>J</i>² = (<i>A</i>², <i>Ay</i>, <i>y</i>²)</span><span>= <i>A</i>(<i>A</i>, <i>y</i>, <i>B</i>) = (<i>A</i>).</span></div>
+<p class="full-only">The middle equality uses <span class="math"><i>y</i>² = <i>AB</i></span>. The last one works because combinations of multiples of <i>A</i> and <i>B</i> already give 1. So the collection behaves like a square root, even when no single number will do the job.</p>
+<h3>What the two grids tell us</h3>
+<p>Picture the original algebraic integers as points on a grid. The ideal gives a second grid inside it. Mathematicians call these grids lattices. We compare how pairs of points multiply on the two grids.</p>
+<div class="full-only">
+<p>Here’s why the ideal helps. Whenever <i>x</i> and <i>z</i> belong to the second grid, their product is a multiple of <i>A</i>. We can use <span class="math"><i>xz</i>/<i>A</i></span> there and <i>xz</i> on the first grid. Reading off one coordinate of each product gives two tables of integers.</p>
+<p>We show that both tables have determinant +1 or −1, that their positive and negative directions match, and that their entries can be aligned to agree modulo 2. A reciprocity calculation for these tables then constrains the next binary digits. Repeating this comparison for different factors and subtracting cancels the part they share.</p>
+<p>For negative <i>Q</i>, individual factors can change sign when we represent them in different ways. Two carefully chosen factors always change sign together. Comparing their product with the square of one of them keeps both quantities positive, so the same calculation works.</p>
+</div>
+<p class="short-only">Since products of points on the second grid are divisible by <i>A</i>, we can divide by <i>A</i> there and still get integer coordinates. A comparison of the grids constrains the binary digits of the factors.</p>
+<p class="callout">A single failed term now forces a whole collection of even-or-odd tests to agree.</p>
+<a class="prooflink" href="https://github.com/iandoxsee/lucas-primitive-divisors/blob/main/docs/signed-cutoffs.md">The comparison for both signs <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a>
+</section>
+<section id="bounds">
+<div class="kicker">04 / Bounding the index</div>
+<h2>How large could a failure be?</h2>
+<p>Every position splits into a power of two and an odd number. For example, <span class="math">360 = 8 × 45</span>. Write the general split as <span class="math"><i>n</i> = 2<sup><i>a</i></sup><i>N</i></span>. We need to limit both parts.</p>
+<h3>First, bound the odd part</h3>
+<p>We use Fourier analysis to separate the repeating patterns in the parity tests. If the tests agree, a polynomial must vanish at many different points. A nonzero polynomial of degree 3 can have at most three distinct roots. The same rule holds for any degree.</p>
+<div class="full-only">
+<p>The points we count are the primitive <i>N</i>th roots of unity, the ones that generate the full circle. Their number is written <span class="math">φ(<i>N</i>)</span>. For example, the opening figure shows why <span class="math">φ(36) = 12</span>.</p>
+<p>There’s one essential check. The zero polynomial vanishes everywhere. To rule it out, we look at the fractions that produced our polynomial. At a carefully chosen point just one denominator vanishes. After multiplying through by all the denominators, exactly one contribution survives. The polynomial really is nonzero.</p>
+<p>For the main theorem, let <i>D</i> be the product of the odd primes occurring to odd powers in <i>Q</i> when <i>Q</i> is positive, or in <span class="math">−<i>Q</i>Δ</span> when it is negative. Use 1 for an empty product. The number <span class="math">σ(<i>D</i>)</span> is the sum of its positive divisors. Both numbers are fixed once we choose the sequence.</p>
+<p>Let <i>h</i> count the different primes whose squares divide <i>N</i>. For <span class="math"><i>N</i> &gt; 1</span>, comparing the number of roots with the degree gives</p>
+<div class="equation"><span>φ(<i>N</i>) ≤ 8 · 2<sup><i>h</i></sup> σ(<i>D</i>).</span></div>
+<p>Could we keep increasing <i>h</i> to escape the limit? Each repeated prime also increases the root count. Checking one odd prime power at a time and multiplying the estimates gives <span class="math"><i>N</i> · 4<sup><i>h</i></sup> ≤ φ(<i>N</i>)²</span>. Put the two inequalities together.</p>
+<div class="calc"><span><i>N</i> · <b>4<sup><i>h</i></sup></b> ≤ φ(<i>N</i>)² ≤ 64 · <b>4<sup><i>h</i></sup></b> σ(<i>D</i>)²</span></div>
+<p>The highlighted factors cancel. What remains is <span class="math"><i>N</i> ≤ 64 σ(<i>D</i>)²</span>. The right side depends only on the sequence. This is why the proof can handle any number of index primes, each raised to any power.</p>
+</div>
+<p class="short-only">We prove that the polynomial really is nonzero. Its degree limits the number of roots, which in turn limits the odd part of a failed position. Even the extra factors from repeated primes cancel when we combine the estimates.</p>
+<h3>Then, bound the power of two</h3>
+<p>Even if the odd part were always 3, the positions <span class="math">3, 6, 12, 24, 48, …</span> would grow forever. A second test closes that gap.</p>
+<p class="full-only">We pick out one repeating component. Over a complete period, the other components cancel in a weighted sum. If the power of two is large enough, the tests have to agree for that whole period. Their common value would give zero in the sum. The chosen component gives a nonzero answer.</p>
+<p class="short-only">A large power of two would force the tests to agree across a full period. Isolating one repeating component shows that it would have to be both zero and nonzero. That contradiction bounds the power of two.</p>
+<p class="full-only">The contradiction forces <span class="math">2<sup><i>a</i></sup> &lt; 4<i>ND</i></span> when <span class="math"><i>N</i> &gt; 1</span>. For pure powers of two, a separate version of the test gives <span class="math">2<sup><i>a</i></sup> &lt; 36<i>D</i></span> for a possible failure above 12.</p>
+<p class="callout">Both parts of a failed position are bounded. Only finitely many positions can fail. Every term beyond them must bring a new prime to an odd power.</p>
+<a class="prooflink" href="https://github.com/iandoxsee/lucas-primitive-divisors/blob/main/docs/four-families.md">The degree and size estimates <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a>
+</section>
+<section id="results">
+<div class="kicker">05 / What we proved</div>
+<h2>Where the guarantee begins</h2>
+<p>The starting point can be different for different sequences. In four families we can give short, explicit bounds. Here <i>u</i> is any odd integer, and the original coprimality and positive discriminant conditions still apply.</p>
+<figure class="bounds">
+<svg viewBox="0 0 540 178" role="img" aria-label="For Q equal to 4 or 12 times an odd square, every position from 13 is guaranteed. For 8 or 24 times an odd square the guarantee starts at 25.">
+<g stroke="#b7c7bc" stroke-dasharray="3 4"><path d="M137 30V171M281 30V171M425 30V171"/></g>
+<g font-family="Arial,sans-serif" fill="#425e54" font-size="15" text-anchor="middle"><text x="137" y="18">1</text><text x="281" y="18">13</text><text x="425" y="18">25</text><text x="34" y="18">Index</text></g>
+<g font-family="Times New Roman,serif" font-size="22" fill="#153832" font-style="italic">
+<text x="6" y="56">Q = 4u²</text><text x="6" y="92">Q = 12u²</text><text x="6" y="128">Q = 8u²</text><text x="6" y="164">Q = 24u²</text></g>
+<g stroke="#dce1db" stroke-width="11"><path d="M137 49H281M137 85H281M137 121H425M137 157H425"/></g>
+<g fill="#0c5a51"><path id="ray" d="M281 43H519V37L537 49 519 61V55H281Z"/><use href="#ray" y="36"/><path id="ray2" d="M425 115H519V109L537 121 519 133V127H425Z"/><use href="#ray2" y="36"/></g>
+</svg>
+<figcaption>Every position on a green arrow is covered, starting at 13 or 25. Gray marks earlier positions where this guarantee makes no claim.</figcaption>
+</figure>
+<p class="full-only">For these families <i>D</i> equals 1 or 3. The odd part of a possible failure is at most 64 or 1,024, respectively. Lean checks the remaining parity conditions over a finite list of possibilities. Each check applies to infinitely many choices of coefficients. The resulting bounds are sufficient and may be larger than necessary.</p>
+<p class="full-only">For example, <span class="math">(<i>P</i>, <i>Q</i>) = (3, −4)</span> works at every index from 13. Changing <i>P</i> to 1 while keeping <i>Q</i> fixed produces a failure at index 18, where the new contribution is 19².</p>
+<h3>What if 16 divides <i>Q</i>?</h3>
+<p>A second factorization gives a consecutive guarantee for positive squares <span class="math"><i>Q</i> = <i>v</i>²</span> where 4 divides <i>v</i> and 16 does not. For example, <span class="math">(<i>P</i>, <i>Q</i>) = (19, 16)</span> works from position 7 onward.</p>
+<p class="full-only">Another argument covers infinitely many selected positions for every eligible <span class="math"><i>Q</i> = 16<i>q</i></span> with <i>q</i> odd. Multiplying related factors gives a number called a norm. A failure would force its remainder upon division by 8 into two disjoint sets.</p>
+<p class="short-only">For every odd <i>q</i> with <span class="math"><i>Q</i> = 16<i>q</i></span>, a product called a norm rules out failures at infinitely many selected positions. Its two predicted remainders modulo 8 are incompatible.</p>
+<div class="calc"><span>1 or 7<small>signed odd square</small></span><span style="color:#647870">vs.</span><span><b>3 or 5</b><small>calculated norm</small></span></div>
+<details><summary>Which positions does the norm test cover?</summary>
+<p>Take an odd integer <i>m</i> greater than 3 with no repeated prime factors. Require that 4 divide <span class="math">φ(<i>m</i>)</span>, which happens automatically if <i>m</i> has at least two distinct odd prime factors.</p>
+<p>Include in <i>m</i> every prime that occurs to an odd power in the absolute value of <i>q</i>. For negative <i>Q</i>, also include every prime occurring to an odd power in Δ. You can multiply by as many additional distinct odd primes as you like.</p>
+<p>If the signed number <i>q</i> leaves remainder 1 modulo 4, use position <i>m</i>. If it leaves remainder 3, use position <span class="math">2<i>m</i></span>. For <span class="math"><i>P</i> = 47</span> and <span class="math"><i>m</i> = 15</span>, this gives position 15 for <span class="math"><i>Q</i> = −48</span> and position 30 for <span class="math"><i>Q</i> = 48</span>.</p>
+</details>
+<p class="full-only">We can also take every <i>d</i>th term of a covered sequence and divide by its term at position <i>d</i>. This gives guarantees for <a href="https://github.com/iandoxsee/lucas-primitive-divisors/blob/main/docs/high-digit.md">specific new pairs of coefficients</a> with arbitrarily many factors of two in the second coefficient.</p>
+<p>The distinction matters. Infinitely many selected positions can leave gaps. We have no general cutoff for arbitrary multiples of 16, no universal cutoff of 31 and no proof for all sequences with nonreal roots. The broader question in <a href="https://arxiv.org/abs/1212.6306">Granville’s paper, §7</a> remains open here.</p>
+</section>
+<section id="verification">
+<div class="kicker">06 / Checking the proof</div>
+<h2>From the recurrence to Lean</h2>
+<p>Lean is a proof assistant. Its kernel checks whether each conclusion follows from the stated assumptions. The standalone build replays 4,033 declarations across 195 modules, including the library entry point.</p>
+<p class="full-only">A separate file defines the recurrence and prime condition again, then checks that the library proves those statements. The replay also checks which axioms the proofs depend on. Only propositional extensionality, classical choice and quotient soundness appear.</p>
+<div class="resources">
+<a class="source" href="https://github.com/iandoxsee/lucas-primitive-divisors/blob/main/verification/Statements.lean">Read the precise theorem statements <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a>
+<a class="source" href="https://github.com/iandoxsee/lucas-primitive-divisors/tree/main/verification">Reproduce the Lean checks <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a>
+<a class="source" href="https://github.com/iandoxsee/lucas-primitive-divisors/blob/main/docs/norm-sixteen.md">Study the norm argument <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a>
+<a class="source" href="https://github.com/iandoxsee/lucas-primitive-divisors">Explore the full project on GitHub <svg class="arrow" aria-hidden="true"><use href="#external"/></svg></a>
+</div>
+<p class="credit">Ian Doxsee used <strong>Astra 6.3</strong> extensively for mathematical exploration, proof development, Lean formalization, testing and exposition. Independent human review is welcome. No claim of priority is made.</p>
+</section>
+</article>
+</div>
+</main>
+<footer><span>Ian Doxsee · Lucas sequences</span><a href="#top">Back to top <svg class="arrow" style="transform:rotate(180deg)" aria-hidden="true"><use href="#down"/></svg></a></footer>
+<script>
+const modes=document.querySelectorAll('[data-mode]');
+const links=[...document.querySelectorAll('.chapters a')];
+const sections=links.map(a=>document.querySelector(a.hash));
+function activeChapter(){
+ let i=0;
+ sections.forEach((el,j)=>{if(el.getBoundingClientRect().top<=120)i=j});
+ if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)i=links.length-1;
+ links.forEach((a,j)=>{if(j===i)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+let offlineMode=new URL(location.href).searchParams.get('view');
+function renderMode(){
+ const short=location.protocol==='file:' ? offlineMode==='short' : new URL(location.href).searchParams.get('view')==='short';
+ document.documentElement.classList.toggle('brief',short);
+ modes.forEach(a=>{
+  let url=new URL(location.href);
+  if(a.dataset.mode==='short')url.searchParams.set('view','short');else url.searchParams.delete('view');
+  url.hash='proof';a.href=url.href;
+  if(a.closest('.modes'))a.setAttribute('aria-current',String((a.dataset.mode==='short')===short));
+ });
+ activeChapter();
+}
+modes.forEach(a=>a.addEventListener('click',e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();
+ let to=document.getElementById('proof');
+ if(a.closest('.modes') && window.scrollY>to.offsetTop+60){
+   to=sections[links.findIndex(l=>l.hasAttribute('aria-current'))]||to;
+ }
+ const url=new URL(a.href);url.hash=to.id;
+ if(location.protocol==='file:'){
+  offlineMode=a.dataset.mode;
+ }else if(location.href!==url.href)history.pushState(null,'',url);
+ renderMode();to.scrollIntoView();
+}));
+window.addEventListener('popstate',renderMode);
+window.addEventListener('scroll',activeChapter,{passive:true});
+window.addEventListener('resize',activeChapter);
+renderMode();
+</script>
+</body>
+</html>

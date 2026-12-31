@@ -2,6 +2,8 @@
 
 **Ian Doxsee** · [Lean 4.24.0](lean-toolchain) · [Theorem statements](verification/Statements.lean) · [Reproduce the checks](verification/README.md)
 
+[Illustrated proof guide](https://iandoxsee.github.io/lucas-primitive-divisors/) · [Short version](https://iandoxsee.github.io/lucas-primitive-divisors/?view=short#proof) · [Self-contained HTML](docs/index.html)
+
 Does every sufficiently late term of a Lucas sequence introduce a new prime to an **odd** power? This repository proves that it does for several classes of real-root sequences. In particular, it proves this for **both signs of $Q$ whenever $4$ divides $Q$ and $16$ does not**.
 
 The distinction matters even in small examples. For $P=3$ and $Q=-8$, the sequence starts $0,1,3,17,75$. The prime $5$ first appears in $75=3\cdot5^2$. Its exponent is even, so the fourth term fails the test.
